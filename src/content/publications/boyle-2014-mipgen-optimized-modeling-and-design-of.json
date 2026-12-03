@@ -1,8 +1,7 @@
 {
   "category": "research",
-  "articleUrl": "http://bioinformatics.oxfordjournals.org/content/early/2014/06/14/bioinformatics.btu353.full.pdf",
   "thumbnail": "/images/papers/boyle_bioinformatics_2014_thumb.jpg",
-  "pdfUrl": "http://bioinformatics.oxfordjournals.org/content/early/2014/06/14/bioinformatics.btu353.full.pdf",
+  "pdfUrl": "/documents/boyle_bioinformatics_2014.pdf",
   "citation": "Boyle et al. MIPgen: optimized modeling and design of molecular inversion probes for targeted resequencing. Bioinformatics (2014)",
   "year": 2014,
   "journal": "MIPgen: optimized modeling and design of molecular inversion probes for targeted resequencing. Bioinformatics",
