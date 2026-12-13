@@ -60,7 +60,7 @@ const {
   />
   <p class={`person-name font-bold mt-1 ${compactName ? 'text-[11.5px]' : 'text-xs'}`} style="text-align: left; margin-bottom: 0;">
     {profileUrl ? (
-      <a href={profileUrl} target="_blank" rel="noopener noreferrer" class="text-lab-blue hover:underline">{name}<span class="sr-only"> (opens in new tab)</span></a>
+      <a href={profileUrl} target="_blank" rel="noopener noreferrer" class="text-lab-blue underline">{name}<span class="sr-only"> (opens in new tab)</span></a>
     ) : name}
   </p>
   <p class="person-title text-xs" style="text-align: left; margin: 0;">{title}</p>
@@ -69,42 +69,42 @@ const {
   {status === 'current' && email && (
     <ObfuscatedEmail
       email={email}
-      class="text-lab-blue hover:underline"
+      class="text-lab-blue underline"
       style={`text-align: left; display: block; font-size: ${compactEmail ? '10.5px' : '12px'}; margin: 0; padding: 2px 0; line-height: 1.4;`}
     />
   )}
   {status === 'current' && jointLab && (
     <p class="person-meta" style="text-align: left; font-size: 11px; margin: 0;">
       (joint with {jointLabUrl ? (
-        <a href={jointLabUrl} target="_blank" rel="noopener noreferrer" class="text-lab-blue hover:underline">{jointLab}<span class="sr-only"> (opens in new tab)</span></a>
+        <a href={jointLabUrl} target="_blank" rel="noopener noreferrer" class="text-lab-blue underline">{jointLab}<span class="sr-only"> (opens in new tab)</span></a>
       ) : jointLab})
     </p>
   )}
   {status === 'current' && affiliateLab && (
     <p class="person-meta" style="text-align: left; font-size: 11px; margin: 0;">
       ({affiliateLabUrl ? (
-        <a href={affiliateLabUrl} target="_blank" rel="noopener noreferrer" class="text-lab-blue hover:underline">{affiliateLab}<span class="sr-only"> (opens in new tab)</span></a>
+        <a href={affiliateLabUrl} target="_blank" rel="noopener noreferrer" class="text-lab-blue underline">{affiliateLab}<span class="sr-only"> (opens in new tab)</span></a>
       ) : affiliateLab})
     </p>
   )}
   {status === 'current' && admin && (
     <p class="person-meta" style="text-align: left; font-size: 11px; margin: 0; line-height: 1.4;">
-      Admin: <ObfuscatedEmail email={admin.email} class="text-lab-blue hover:underline" /> ({admin.name})
+      Admin: <ObfuscatedEmail email={admin.email} class="text-lab-blue underline" /> ({admin.name})
     </p>
   )}
   {status === 'current' && links && (
     <p class="person-meta" style="text-align: left; font-size: 11px; margin: 2px 0 0; line-height: 1.4;">
       {links.hhmi && (
-        <a href={links.hhmi} target="_blank" rel="noopener noreferrer" class="text-lab-blue hover:underline">HHMI<span class="sr-only"> (opens in new tab)</span></a>
+        <a href={links.hhmi} target="_blank" rel="noopener noreferrer" class="text-lab-blue underline">HHMI<span class="sr-only"> (opens in new tab)</span></a>
       )}{links.hhmi && links.briefBio && ', '}
       {links.briefBio && (
-        <a href={links.briefBio} target="_blank" rel="noopener noreferrer" class="text-lab-blue hover:underline">Brief Bio<span class="sr-only"> (opens in new tab)</span></a>
+        <a href={links.briefBio} target="_blank" rel="noopener noreferrer" class="text-lab-blue underline">Brief Bio<span class="sr-only"> (opens in new tab)</span></a>
       )}{links.briefBio && links.nihBiosketch && ', '}
       {links.nihBiosketch && (
-        <a href={links.nihBiosketch} target="_blank" rel="noopener noreferrer" class="text-lab-blue hover:underline">NIH Biosketch<span class="sr-only"> (opens in new tab)</span></a>
+        <a href={links.nihBiosketch} target="_blank" rel="noopener noreferrer" class="text-lab-blue underline">NIH Biosketch<span class="sr-only"> (opens in new tab)</span></a>
       )}{links.nihBiosketch && links.cv && ', '}
       {links.cv && (
-        <a href={links.cv} target="_blank" rel="noopener noreferrer" class="text-lab-blue hover:underline">CV<span class="sr-only"> (opens in new tab)</span></a>
+        <a href={links.cv} target="_blank" rel="noopener noreferrer" class="text-lab-blue underline">CV<span class="sr-only"> (opens in new tab)</span></a>
       )}
     </p>
   )}
@@ -113,7 +113,7 @@ const {
   {status === 'alumni' && jointLab && (
     <p class="person-meta" style="text-align: left; font-size: 11px; margin: 0;">
       (joint with {jointLabUrl ? (
-        <a href={jointLabUrl} target="_blank" rel="noopener noreferrer" class="text-lab-blue hover:underline">{jointLab}<span class="sr-only"> (opens in new tab)</span></a>
+        <a href={jointLabUrl} target="_blank" rel="noopener noreferrer" class="text-lab-blue underline">{jointLab}<span class="sr-only"> (opens in new tab)</span></a>
       ) : jointLab})
     </p>
   )}
@@ -123,7 +123,7 @@ const {
   {status === 'alumni' && currentPosition && (
     <p class="person-meta text-xs" style="text-align: left; margin: 0;">
       Current: {currentPositionUrl ? (
-        <a href={currentPositionUrl} target="_blank" rel="noopener noreferrer" class="text-lab-blue hover:underline">{currentPosition}<span class="sr-only"> (opens in new tab)</span></a>
+        <a href={currentPositionUrl} target="_blank" rel="noopener noreferrer" class="text-lab-blue underline">{currentPosition}<span class="sr-only"> (opens in new tab)</span></a>
       ) : currentPosition}
     </p>
   )}
@@ -138,5 +138,11 @@ const {
   }
   .person-meta {
     color: var(--theme-text-muted);
+  }
+  /* Vertical padding on inline links enlarges the tap/click target to >= 24px
+     (WCAG 2.2 SC 2.5.8) without changing line spacing. Applies to links added by JS too. */
+  .person-card :global(a) {
+    padding-block: 6px !important;   /* !important: email links get an inline padding from their wrapper */
+    margin-block: -4px !important;   /* cancels the extra height on block-level (email) links; ignored on inline links */
   }
 </style>

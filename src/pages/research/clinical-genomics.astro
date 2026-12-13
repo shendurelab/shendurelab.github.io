@@ -7,7 +7,7 @@ const publicationRows = [
   [
     { image: 'Abadie_CellPress_January2024_thumb.png', articleUrl: 'https://www.cell.com/immunity/abstract/S1074-7613(23)00537-X', authors: 'Abadie, Daza et al.', title: 'Reversible, tunable epigenetic silencing of TCF-1 generates flexibility in the T cell memory decision', journal: 'Cell Press', year: 2024, pmid: '38301652', pdfFile: 'Abadie_Cell Press_January2024.pdf', collaboration: 'with Cao, Kueh Labs' },
     { image: 'choi_nature_2022_thumb.png', articleUrl: 'https://www.nature.com/articles/s41587-021-01025-z', authors: 'Choi, Chen et al.', title: 'Precise genomic deletions using paired prime editing', journal: 'Nature Biotechnology', year: 2022, pmid: '34650269', pdfFile: 'choi_natureBiotech_2022.pdf', collaboration: 'with Choi Lab' },
-    { image: 'Srivatsan_ClinicalChemistry_2022_thumb.png', articleUrl: 'https://academic.oup.com/clinchem/article/68/1/143/6323225', authors: 'Srivatsan et al.', title: 'SwabExpress: An end-to-end protocol for extraction-free COVID-19 testing', journal: 'Clinical Chemistry', year: 2021, pmid: '32511368', pdfFile: 'Srivatsan_ClinicalChemistry_2022.pdf', collaboration: 'with Brandstetter, Debley, Starita Labs' },
+    { image: 'Srivatsan_ClinicalChemistry_2022_thumb.png', articleUrl: 'https://academic.oup.com/clinchem/article/68/1/143/6323225', authors: 'Srivatsan et al.', title: 'SwabExpress: An end-to-end protocol for extraction-free COVID-19 testing', journal: 'Clinical Chemistry', year: 2021, pmid: '32511368', pdfFile: 'Srivatsan_ClinicalChemistry_2022.pdf', collaboration: 'with Starita Lab' },
   ],
   [
     { image: 'bedford_science_2020_thumb.png', articleUrl: 'https://science.sciencemag.org/content/370/6516/571', authors: 'Bedford, Greninger, Roychoudhury, Starita, Famulare et al.', title: 'Cryptic transmission of SARS-CoV-2 in Washington state', journal: 'Science', year: 2020, pmid: '32913002', pdfFile: 'bedford_science_2020.pdf', collaboration: 'with Bedford Lab' },
@@ -67,12 +67,11 @@ const years = Object.keys(pubsByYear).sort((a, b) => Number(b) - Number(a));
 <BaseLayout title="Translating Genomics to the Clinic">
   <!-- Mobile Year Scrollbar -->
   <nav class="lg:hidden sticky top-16 z-40 year-scrollbar border-b" aria-label="Jump to year">
-    <div class="flex overflow-x-auto scrollbar-hide px-4 py-2 gap-2" role="list">
+    <div class="flex overflow-x-auto scrollbar-hide px-4 py-2 gap-2">
       {years.map(year => (
         <a
           href={`#year-${year}`}
           class="year-pill flex-shrink-0 px-4 py-3 text-sm rounded-full border transition-colors"
-          role="listitem"
           aria-label={`Jump to ${year} publications`}
         >
           {year}
@@ -125,8 +124,8 @@ const years = Object.keys(pubsByYear).sort((a, b) => Number(b) - Number(a));
     color: var(--theme-text-secondary);
   }
   .year-pill:hover, .year-pill:focus-visible {
-    background-color: var(--color-lab-orange);
-    border-color: var(--color-lab-orange);
+    background-color: var(--color-lab-orange-dark);
+    border-color: var(--color-lab-orange-dark);
     color: white;
   }
   .page-subtitle {

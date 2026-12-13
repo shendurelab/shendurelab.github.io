@@ -146,12 +146,35 @@
 
       this.setupCanvas();
       this.initColumns();
-      if (!this.reducedMotion) {
+      // Visitors who prefer reduced motion start paused (one static frame);
+      // everyone can pause/play with the footer button (WCAG 2.2.2).
+      this.paused = this.reducedMotion;
+      if (!this.paused) {
         this.animate(0);
       } else {
         // Draw one static frame
         this.drawFrame(0);
       }
+    }
+
+    pause() {
+      if (this.paused) return;
+      this.paused = true;
+      if (this.animationId) cancelAnimationFrame(this.animationId);
+      this.animationId = null;
+      this.notify();
+    }
+
+    play() {
+      if (!this.paused) return;
+      this.paused = false;
+      this.lastTime = performance.now();
+      this.animate(this.lastTime);
+      this.notify();
+    }
+
+    notify() {
+      window.dispatchEvent(new CustomEvent('sequencerain:statechange', { detail: { paused: this.paused } }));
     }
 
     setupCanvas() {

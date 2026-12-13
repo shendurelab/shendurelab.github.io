@@ -245,7 +245,7 @@
   },
   {
     "category": "research",
-    "articleUrl": "https://www.science.org/doi/10.1126/science.abb9536?cookieSet=1",
+    "articleUrl": "https://www.science.org/doi/10.1126/science.abb9536",
     "thumbnail": "/images/papers/Srivatsan_Science_2021_thumb(New).png",
     "pdfUrl": "/documents/Srivatsan_Science_2021(new).pdf",
     "citation": "Srivatsan, Regier et al.  Embryo-scale, single-cell spatial transcriptomics. Science (2021)",
@@ -277,7 +277,7 @@
     "year": 2021,
     "journal": "Single-cell lineage tracing of metastatic cancer reveals selection of hybrid EMT states. Cancer Cell",
     "pmid": "34115987",
-    "collaboration": "with Lengner and McKenna Labs",
+    "collaboration": "with McKenna, Lengner Labs",
     "slug": "simeonov-2021-single-cell-lineage-tracing-of-metas",
     "sortOrder": 23
   },
@@ -296,7 +296,7 @@
   },
   {
     "category": "research",
-    "articleUrl": "https://science.sciencemag.org/content/370/6518/eaba7612.full?ijkey=cXtIBunS1NR.E&keytype=ref&siteid=sci",
+    "articleUrl": "https://science.sciencemag.org/content/370/6518/eaba7612.full",
     "thumbnail": "/images/papers/domcke_science_2020_thumb.png",
     "pdfUrl": "/documents/domcke_science_2020.pdf",
     "citation": "Domcke, Hill, Daza et al.  A human cell atlas of fetal chromatin accessibility. Science (2020)",
@@ -384,7 +384,7 @@
   },
   {
     "category": "research",
-    "articleUrl": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(19)30618-5?",
+    "articleUrl": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(19)30618-5",
     "thumbnail": "/images/papers/yin_mol_cell_2019 thumbnail.jpg",
     "pdfUrl": "/documents/yin_mol_cell_2019.pdf",
     "citation": "Yin et al. High-Throughput Single-Cell Sequencing with Linear Amplification. Molecular  Cell (2019)",
@@ -642,7 +642,7 @@
     "year": 2017,
     "journal": "Comprehensive single cell transcriptional profiling of a multicellular organism by combinatorial indexing. Science",
     "pmid": "28818938",
-    "collaboration": "with Trapnell and Waterston Labs",
+    "collaboration": "with Trapnell Lab",
     "slug": "cao-2017-comprehensive-single-cell-transcriptional",
     "sortOrder": 52
   },

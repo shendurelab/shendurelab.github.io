@@ -145,12 +145,12 @@ const meetings = [
     </div>
 
     <!-- Mobile Card Layout (hidden on desktop) -->
-    <div class="md:hidden space-y-3" role="list" aria-label="Upcoming lab meeting schedule">
+    <section class="md:hidden space-y-3" aria-label="Upcoming lab meeting schedule">
       {meetings.map((meeting) => (
         meeting.divider ? (
-          <div class="mobile-divider font-semibold text-sm py-2" role="separator">{meeting.divider}</div>
+          <h2 class="mobile-divider font-semibold text-sm py-2">{meeting.divider}</h2>
         ) : (
-          <div class={`meeting-card rounded-lg border p-4 ${meeting.note?.startsWith('NO MEETING') ? 'no-meeting-card' : ''}`} role="listitem">
+          <div class={`meeting-card rounded-lg border p-4 ${meeting.note?.startsWith('NO MEETING') ? 'no-meeting-card' : ''}`}>
             <div class="flex justify-between items-start mb-1">
               <span class="font-semibold meeting-card-date">{meeting.date}</span>
               <span class="text-sm meeting-card-time">{meeting.time}</span>
@@ -168,7 +168,7 @@ const meetings = [
           </div>
         )
       ))}
-    </div>
+    </section>
 
     <div class="meeting-info mt-10 p-6 rounded-lg border">
       <h2 class="text-lg font-semibold mb-2">Meeting Info</h2>
@@ -228,12 +228,12 @@ const meetings = [
       background-color: #374151;
     }
     .divider-row td {
-      color: var(--color-lab-orange);
+      color: var(--color-lab-orange-text);
       border-top: 2px solid var(--color-lab-orange);
       border-bottom: 2px solid var(--color-lab-orange);
     }
     .mobile-divider {
-      color: var(--color-lab-orange);
+      color: var(--color-lab-orange-text);
       border-top: 2px solid var(--color-lab-orange);
       border-bottom: 2px solid var(--color-lab-orange);
       text-align: center;

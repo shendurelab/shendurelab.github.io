@@ -5,9 +5,9 @@ import YearNavScript from '../../components/shared/YearNavScript.astro';
 
 const publicationRows = [
   [
-    { image: 'Simeonov_cancerCell_2021_thumb(2).png', articleUrl: 'https://www.cell.com/cancer-cell/fulltext/S1535-6108(21)00271-3', authors: 'Simeonov et al.', title: 'Single-cell lineage tracing of metastatic cancer reveals selection of hybrid EMT states', journal: 'Cancer Cell', year: 2021, pmid: '34115987', pdfFile: 'Simeonov_cancerCell_2021(correctpaper).pdf', collaboration: 'with Simeonov, McKenna, Lengner Labs' },
+    { image: 'Simeonov_cancerCell_2021_thumb(2).png', articleUrl: 'https://www.cell.com/cancer-cell/fulltext/S1535-6108(21)00271-3', authors: 'Simeonov et al.', title: 'Single-cell lineage tracing of metastatic cancer reveals selection of hybrid EMT states', journal: 'Cancer Cell', year: 2021, pmid: '34115987', pdfFile: 'Simeonov_cancerCell_2021(correctpaper).pdf', collaboration: 'with McKenna, Lengner Labs' },
     { image: 'kircher_nature_communications_2019 thumbnail.jpg', articleUrl: 'https://www.nature.com/articles/s41467-019-11526-w', authors: 'Kircher, Xiong, Martin, Schubach et al.', title: 'Saturation mutagenesis of twenty disease-associated regulatory elements at single base-pair resolution', journal: 'Nature Communications', year: 2019, pmid: '31395865', pdfFile: 'kircher_nature_communications_2019.pdf', collaboration: 'with Ahituv, Kircher Labs' },
-    { image: 'klein_nature_2019_thumb.jpg', articleUrl: 'https://www.nature.com/articles/s41467-019-10439-y', authors: 'Klein et al.', title: 'Functional testing of thousands of osteoarthritis-associated variants for regulatory activity', journal: 'Nature Communications', year: 2019, pmid: '31164647', pdfFile: 'klein_nature_2019.pdf' },
+    { image: 'klein_nature_2019_thumb.jpg', articleUrl: 'https://www.nature.com/articles/s41467-019-10439-y', authors: 'Klein, Keith et al.', title: 'Functional testing of thousands of osteoarthritis-associated variants for regulatory activity', journal: 'Nature Communications', year: 2019, pmid: '31164647', pdfFile: 'klein_nature_2019.pdf' },
   ],
   [
     { image: 'rentzsch_nucleic_2019.png', articleUrl: 'https://academic.oup.com/nar/article/47/D1/D886/5146191', authors: 'Rentzsch et al.', title: 'CADD: predicting the deleteriousness of variants throughout the human genome', journal: 'Nucleic Acids Research', year: 2019, pmid: '30371827', pdfFile: 'rentzsch_nucleic_2019.pdf', collaboration: 'with Kircher Lab' },
@@ -67,12 +67,11 @@ const years = Object.keys(pubsByYear).sort((a, b) => Number(b) - Number(a));
 <BaseLayout title="Genetic Basis of Human Disease">
   <!-- Mobile Year Scrollbar -->
   <nav class="lg:hidden sticky top-16 z-40 year-scrollbar border-b" aria-label="Jump to year">
-    <div class="flex overflow-x-auto scrollbar-hide px-4 py-2 gap-2" role="list">
+    <div class="flex overflow-x-auto scrollbar-hide px-4 py-2 gap-2">
       {years.map(year => (
         <a
           href={`#year-${year}`}
           class="year-pill flex-shrink-0 px-4 py-3 text-sm rounded-full border transition-colors"
-          role="listitem"
           aria-label={`Jump to ${year} publications`}
         >
           {year}
@@ -125,8 +124,8 @@ const years = Object.keys(pubsByYear).sort((a, b) => Number(b) - Number(a));
     color: var(--theme-text-secondary);
   }
   .year-pill:hover, .year-pill:focus-visible {
-    background-color: var(--color-lab-orange);
-    border-color: var(--color-lab-orange);
+    background-color: var(--color-lab-orange-dark);
+    border-color: var(--color-lab-orange-dark);
     color: white;
   }
   .page-subtitle {

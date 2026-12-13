@@ -252,12 +252,11 @@ const years = Object.keys(photosByYear).map(Number).sort((a, b) => b - a);
 <BaseLayout title="Fun | Shendure Lab">
   <!-- Mobile Year Scrollbar -->
   <nav class="md:hidden sticky top-16 z-40 year-scrollbar border-b" aria-label="Jump to year">
-    <div class="flex overflow-x-auto scrollbar-hide px-4 py-2 gap-2" role="list">
+    <div class="flex overflow-x-auto scrollbar-hide px-4 py-2 gap-2">
       {years.map(year => (
         <a
           href={`#year-${year}`}
           class="year-pill flex-shrink-0 px-4 py-3 text-sm rounded-full border transition-colors"
-          role="listitem"
           aria-label={`Jump to ${year} photos`}
         >
           {year}
@@ -342,11 +341,11 @@ const years = Object.keys(photosByYear).map(Number).sort((a, b) => b - a);
 
   <style>
     .year-link.active {
-      background-color: #ED943C;
+      background-color: var(--color-lab-orange-dark); /* 5.7:1 with white text */
       color: white;
     }
     .year-link.active:hover {
-      background-color: #d4832f;
+      background-color: #7A4200;
       color: white;
     }
     .year-scrollbar {
@@ -359,8 +358,8 @@ const years = Object.keys(photosByYear).map(Number).sort((a, b) => b - a);
       color: var(--theme-text-secondary);
     }
     .year-pill:hover, .year-pill:focus-visible, .year-pill.active {
-      background-color: var(--color-lab-orange);
-      border-color: var(--color-lab-orange);
+      background-color: var(--color-lab-orange-dark);
+      border-color: var(--color-lab-orange-dark);
       color: white;
     }
     .photo-title {
