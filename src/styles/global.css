@@ -9,6 +9,8 @@
   --theme-text-muted: #6b7280;
   --theme-border: #e5e7eb;
   --theme-card-bg: #ffffff;
+  /* Orange for small text: 5.7:1 on white (the lighter --color-lab-orange is only 3.9:1, fine for large headings) */
+  --color-lab-orange-text: #9E5500;
 }
 
 .dark {
@@ -19,6 +21,7 @@
   --theme-text-muted: #9ca3af;
   --theme-border: #374151;
   --theme-card-bg: #1f2937;
+  --color-lab-orange-text: #C26A10;
   /* Accessible blue for dark mode - 5.0:1 contrast ratio */
   --color-lab-blue-accessible: #5C8AFF;
 }
@@ -34,7 +37,7 @@
   --color-lab-blue: #0029CC;          /* 4.7:1 contrast on white - WCAG AA compliant */
 
   /* WCAG AA Accessible variants */
-  --color-lab-orange: #C26A10;        /* 4.63:1 contrast on white - use for text */
+  --color-lab-orange: #C26A10;        /* 3.9:1 on white - large text/headings only; use --color-lab-orange-text for small text */
   --color-lab-orange-dark: #9E5500;   /* 5.74:1 contrast with white - use for buttons */
   --color-lab-blue-dark: #002BB8;     /* Enhanced contrast */
 

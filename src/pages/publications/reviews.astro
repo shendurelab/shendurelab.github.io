@@ -29,12 +29,11 @@ const years = Object.keys(publicationsByYear).sort((a, b) => Number(b) - Number(
 <BaseLayout title="Featured Review Articles | Shendure Lab">
   <!-- Mobile Year Scrollbar -->
   <nav class="lg:hidden sticky top-16 z-40 year-scrollbar border-b" aria-label="Jump to year">
-    <div class="flex overflow-x-auto scrollbar-hide px-4 py-2 gap-2" role="list">
+    <div class="flex overflow-x-auto scrollbar-hide px-4 py-2 gap-2">
       {years.map(year => (
         <a
           href={`#year-${year}`}
           class="year-pill flex-shrink-0 px-4 py-3 text-sm rounded-full border transition-colors"
-          role="listitem"
           aria-label={`Jump to ${year} publications`}
         >
           {year}
@@ -85,8 +84,8 @@ const years = Object.keys(publicationsByYear).sort((a, b) => Number(b) - Number(
       color: var(--theme-text-secondary);
     }
     .year-pill:hover, .year-pill:focus-visible, .year-pill.active {
-      background-color: var(--color-lab-orange);
-      border-color: var(--color-lab-orange);
+      background-color: var(--color-lab-orange-dark);
+      border-color: var(--color-lab-orange-dark);
       color: white;
     }
     .pub-subtitle {

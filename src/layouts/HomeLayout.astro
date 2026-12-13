@@ -114,9 +114,25 @@ const navItems = [
         <div class="home-footer-inner">
           <span class="home-footer-copyright">&copy; {currentYear} Shendure Lab</span>
           <CatEasterEgg />
+          <button type="button" id="rain-toggle" class="rain-toggle">Pause background animation</button>
         </div>
       </footer>
     </div>
+
+    <!-- Pause/play control for the background animation (WCAG 2.2.2) -->
+    <script is:inline>
+      (function() {
+        var btn = document.getElementById('rain-toggle');
+        var rain = window.__sequenceRain;
+        if (!btn || !rain) { if (btn) btn.hidden = true; return; }
+        function render(paused) {
+          btn.textContent = paused ? 'Play background animation' : 'Pause background animation';
+        }
+        render(rain.paused);
+        btn.addEventListener('click', function() { rain.paused ? rain.play() : rain.pause(); });
+        window.addEventListener('sequencerain:statechange', function(e) { render(e.detail.paused); });
+      })();
+    </script>
 
     <!-- Decode obfuscated emails after page load -->
     <script is:inline>
@@ -152,6 +168,9 @@ const navItems = [
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    /* The hero glow (.hero-content::before) is wider than the viewport on phones;
+       clip it so the page never scrolls sideways (WCAG 1.4.10 Reflow). */
+    overflow-x: clip;
   }
 
   /* Glassmorphism navigation */
@@ -220,8 +239,27 @@ const navItems = [
   }
 
   .home-footer-copyright {
-    color: rgba(255, 255, 255, 0.3);
+    color: rgba(255, 255, 255, 0.6);
     font-size: 0.75rem;
+  }
+
+  /* Quiet text-style control under the cat; still >= 24px tall with a visible focus ring */
+  .rain-toggle {
+    min-height: 32px;
+    padding: 0.25rem 0.75rem;
+    background: transparent;
+    border: 0;
+    border-radius: 6px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.7rem;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  .rain-toggle:hover {
+    color: #fff;
   }
 
   /* Mobile responsive */

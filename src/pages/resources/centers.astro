@@ -114,16 +114,19 @@ const centers = [
       color: #374151;
     }
     .center-name-text {
-      color: var(--theme-text-secondary);
+      color: #1f2937; /* card is white in both themes */
+    }
+    :global(.dark) .center-card :global(.text-lab-blue) {
+      color: #0029CC !important; /* dark-mode light-blue is unreadable on the white card */
     }
     .center-card-sunset {
       opacity: 0.85;
     }
     .center-sunset-notice {
-      color: #6b7280;
+      color: #374151; /* card is at 85% opacity, so use a darker gray to stay above 4.5:1 */
     }
     :global(.dark) .center-sunset-notice {
-      color: #6b7280;
+      color: #374151;
     }
   </style>
 </BaseLayout>
