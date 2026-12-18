@@ -33,6 +33,7 @@
     "photo": "/images/lab/Chiu2.jpg",
     "title": "Research Scientist Assistant",
     "role": "research-scientist-assistant",
+    "email": "melchiu@uw.edu",
     "status": "current"
   },
   {
@@ -44,6 +45,8 @@
     "status": "alumni",
     "startYear": 2025,
     "endYear": 2026,
+    "currentPosition": "Research Technician, Fred Hutch Cancer Center",
+    "currentPositionUrl": "https://research.fredhutch.org/tapscott/en/lab-members.html",
     "sortOrder": 0
   },
   {
@@ -96,7 +99,7 @@
     "name": "Shruti Jain",
     "slug": "shruti-jain",
     "photo": "/images/lab/jain1.jpg",
-    "title": "Graduate Student",
+    "title": "Graduate Student (GS)",
     "role": "graduate-student",
     "email": "sjain2@uw.edu",
     "status": "current",
@@ -165,7 +168,7 @@
     "name": "Connor Kubo",
     "slug": "connor-kubo",
     "photo": "/images/lab/ConnorKubo(2022)3.jpg",
-    "title": "Graduate Student",
+    "title": "Graduate Student (GS)",
     "role": "graduate-student",
     "email": "connork3@uw.edu",
     "status": "current",
@@ -193,7 +196,7 @@
     "name": "David Lee",
     "slug": "david-lee",
     "photo": "/images/lab/david_lee1.jpg",
-    "title": "Graduate Student",
+    "title": "Graduate Student (GS)",
     "role": "graduate-student",
     "email": "davidsl@uw.edu",
     "status": "current",
@@ -474,7 +477,7 @@
     "endYear": 2024,
     "jointLab": "Trapnell Lab",
     "dissertation": "Scalable methods for genomic analysis of in vitro models of mammalian embryogenesis ",
-    "currentPosition": "Medical Student"
+    "currentPosition": "Medical Resident, UCSF"
   },
   {
     "name": "Jean-Benoît Lalanne",
@@ -838,7 +841,7 @@
     "name": "Hannah Pliner",
     "slug": "hannah-pliner",
     "photo": "/images/lab/pliner.jpg",
-    "title": "Graduate Student",
+    "title": "Graduate Student (GS)",
     "role": "graduate-student",
     "status": "alumni",
     "startYear": 2015,

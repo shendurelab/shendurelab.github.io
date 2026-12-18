@@ -435,7 +435,7 @@
   {
     "category": "research",
     "articleUrl": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkz487/5511473",
-    "thumbnail": "/images/papers/chen_nucleic_2019_thumb.png",
+    "thumbnail": "/images/papers/Chen_Nucleic_2019_thumb.png",
     "pdfUrl": "/documents/chen_nucleic_2019.pdf",
     "citation": "Chen, McKenna, Schreiber et al. Massively parallel profiling and predictive modeling of the outcomes of CRISPR/Cas9-mediated double-strand break repair. Nucleic Acids Research (2019)",
     "year": 2019,
@@ -1033,7 +1033,7 @@
     "year": 2014,
     "journal": "A general framework for estimating the relative pathogenicity of human genetic variants. Nature Genetics",
     "pmid": "24487276",
-    "collaboration": "with Witten and Cooper Labs",
+    "collaboration": "with Cooper Lab",
     "slug": "kircher-2014-a-general-framework-for-estimating-th",
     "sortOrder": 83
   },
